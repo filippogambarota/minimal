@@ -1,6 +1,6 @@
 .DS_Store
 /.luarc.json
-*template.*
+template.*
 !template.qmd
 *_files
 .Rproj.user

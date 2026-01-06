@@ -1,30 +1,34 @@
 ---
-title: Untitled
+title: Amazing Title
+subtitle: Amazing Subtitle
 format:
-  minimal-revealjs: default
-#  minimal-beamer: default
-author: filippogambarota
+  # minimal-revealjs: default
+  #   chalkboard:
+  #     theme: whiteboard
+  #     boardmarker-width: 5
+  #     buttons: false
+  minimal-beamer: default
+author: Filippo Gambarota
+institute: University of Padova
 email: filippo.gambarota@unipd.it
 web: filippogambarota.github.io
+# date-format: "*[Last modified:] DD-MM-YYYY*"
 date: last-modified
 bibliography: "files/references.bib"
 csl: "https://raw.githubusercontent.com/citation-style-language/styles/master/apa.csl"
 final-slide: true
-final-slide-logo: img/psicostat-logo.pdf
+final-slide-logo: img/psicostat-logo.pdf # only for beamer
 toc: true
+qrcode: filippogambarota.github.io
 slide-number: true
+knitr:
+  opts_chunk: 
+    comment: "#>"
+execute:
+  echo: false
+  warning: false
+environments: aside
 ---
-
-```{r}
-#| label: setup
-#| include: false
-knitr::opts_chunk$set(echo = TRUE,
-                      dev = "pdf",
-                      fig.width = 7,
-                      fig.asp = 0.618,
-                      fig.align = "center",
-                      comment = "#>")
-```
 
 ```{r}
 #| label: packages
@@ -32,6 +36,7 @@ knitr::opts_chunk$set(echo = TRUE,
 library(ggplot2)
 library(viridis)
 ```
+
 
 ```{r}
 #| label: ggplot2
@@ -61,6 +66,7 @@ scale_fill_discrete <- scale_fill_viridis_d
 This is an amazing slide!
 
 - bullet 1
+    - bullet 1.1
 - bullet 2
 - bullet n
 
@@ -69,17 +75,21 @@ This is an amazing slide!
 Another amazing slide
 
 1. bullet 1
+    1. bullet 1.1
 2. bullet 2
 3. bullet 3
 
 ## Subsection
 
-The link [www.google.com](www.google.com)
+The link [www.google.com](https://www.google.com)
 
 ## Code
 
+This is some inline code `mean(rnorm(100))`.
+
 ```{r}
-#| eval: false
+#| echo: true
+
 library(tidyverse)
 
 iris |> 
@@ -87,8 +97,52 @@ iris |>
   summarise(m = mean(Sepal.Length))
 ```
 
-## References
+## Quotes and footnotes
+
+You can also include some quotes:
+
+> All Models are wrong.
+
+You can create footnotes without number as:
+
+````markdown
+::: aside
+This is a note on the bottom of the slide. 
+(only in html)
+:::
+````
+
+Or standard footnotes^[This is a standard footnote.]
+
+::: {.content-visible unless-format="beamer"}
+This is a note on the bottom of the slide.
+:::
+
+## Some callouts
+
+::: {.callout-note}
+Some amazing message!
+:::
+
+::: {.callout-tip}
+Some amazing message!
+:::
+
+::: {.callout-warning}
+Some amazing message!
+:::
+
+## Citations
 
 You can include also some references @Ho2019-kp or [-@Sanchez-Meca2003-tz] or [@Patil2019-ms]
 
-## References {.refs}
+## Figures
+
+```{r}
+iris |> 
+  ggplot(aes(x = Sepal.Length, y = Petal.Width, color = Species)) +
+  geom_point() +
+  geom_smooth()
+```
+
+## References
