@@ -27,7 +27,6 @@ knitr:
 execute:
   echo: false
   warning: false
-environments: aside
 ---
 
 ```{r}
