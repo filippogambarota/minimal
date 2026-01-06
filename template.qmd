@@ -12,7 +12,7 @@ author: Filippo Gambarota
 institute: University of Padova
 email: filippo.gambarota@unipd.it
 web: filippogambarota.github.io
-# date-format: "*[Last modified:] DD-MM-YYYY*"
+date-format: "[\\@EVENT] YYYY"
 date: last-modified
 bibliography: "files/references.bib"
 csl: "https://raw.githubusercontent.com/citation-style-language/styles/master/apa.csl"
@@ -145,4 +145,4 @@ iris |>
   geom_smooth()
 ```
 
-## References
+## References {.allowframebreaks}
