@@ -2,12 +2,12 @@
 title: Amazing Title
 subtitle: Amazing Subtitle
 format:
-  # minimal-revealjs: default
-  #   chalkboard:
-  #     theme: whiteboard
-  #     boardmarker-width: 5
-  #     buttons: false
-  minimal-beamer: default
+  minimal-revealjs:
+    chalkboard:
+      theme: whiteboard
+      boardmarker-width: 5
+      buttons: false
+  #minimal-beamer: default
 author: Filippo Gambarota
 institute: University of Padova
 email: filippo.gambarota@unipd.it
@@ -60,7 +60,7 @@ scale_fill_discrete <- scale_fill_viridis_d
 
 # Section
 
-## Subsection
+## Subsection {.smaller}
 
 This is an amazing slide!
 

@@ -1,23 +1,27 @@
-# <%= title %> Format
+# Quarto Minimal
 
-## Installing
-
-*TODO*: Replace the `<github-organization>` with your GitHub organization.
+This is a very minimal template for creating presentations in beamer and reveal.js. You can add the template to an existing project using:
 
 ```bash
-quarto use template <github-organization>/<%= filesafename %>
+quarto add filippogambarota/minimal
 ```
 
-This will install the extension and create an example qmd file that you can use as a starting place for your article.
+Alternatively you can start a new directory with a template `qmd` file using:
 
-## Using
+```bash
+quarto use template grantmcdermott/quarto-revealjs-clean
+```
 
-*TODO*: Describe how to use your format.
+# News
 
-## Format Options
+## 1.0.2
 
-*TODO*: If your format has options that can be set via document metadata, describe them.
+- Fixed the usage of `{.class}` that previously was in conflict with the custom text sizes of heading (H1, H2)
 
-## Example
+## 1.0.1
 
-Here is the source code for a minimal sample document: [example.qmd](example.qmd).
+- Minor fix
+
+## 1.0.0
+
+- Initial release
